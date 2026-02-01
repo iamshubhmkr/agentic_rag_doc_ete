@@ -1,0 +1,17 @@
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-google-genai
+langgraph
+chromadb
+rank_bm25
+sentence-transformers
+python-dotenv
+pypdf
+beautifulsoup4
+unstructured
+networkx
+streamlit
